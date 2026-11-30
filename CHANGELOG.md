@@ -11,6 +11,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- **rmcp 3.12.0**, version 1.0.1 — exact-pinned to the HERO workspace's rmcp,
+  so the app still links one copy. Nothing this server sends changes: its tools
+  are described by explicit attributes or by doc comments placed where 3.11.0
+  already kept them (rust-sdk#1485 fixes the other placement), and cache hints
+  are now left out for legacy peers (#1470). rmcp adds `jiff` beside an
+  optional `chrono` (#1474).
+
 ### Breaking changes for 1.0.0
 
 - **HeroMail** — the Rust crate and CLI command are now `heromail`. MCP
