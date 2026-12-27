@@ -64,8 +64,9 @@ rmcp = { version = "=3.17.0", features = ["server", "macros", "transport-io"] }
 # sqlx-sqlite 0.9.1 accepts libsqlite3-sys below 0.41.
 # libsqlite3-sys has `links = "sqlite3"`, so exactly one version may exist in
 # any dependency graph: an embedding workspace that also carries sqlx-sqlite
-# must converge on it. Bump together with the embedder's sqlx.
-rusqlite = { version = "0.44", default-features = false, features = ["bundled"] }
+# must converge on it. Bump together with the embedder's sqlx: renovate.json
+# holds it below 0.44 until then.
+rusqlite = { version = "0.43", default-features = false, features = ["bundled"] }
 schemars = { version = "1.2", features = ["chrono04"] }
 keyring-core = "1.1"
 serde = { version = "1", features = ["derive"] }
