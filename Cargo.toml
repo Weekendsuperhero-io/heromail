@@ -52,7 +52,7 @@ mail-parser = "1.0.2"
 mail-auth = { version = "0.16", default-features = false, features = ["aws-lc-rs", "rustls-platform-verifier"] }
 parking_lot = "0.13"
 percent-encoding = "2"
-printpdf = { version = "0.12", default-features = false }
+printpdf = { version = "0.14", default-features = false }
 psl = "2"
 reqwest = { version = "0.13", features = ["json"] }
 # Exact-pinned to the HERO workspace's rmcp, so the app links
