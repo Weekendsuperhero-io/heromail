@@ -2,5 +2,13 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended"
+  ],
+  "packageRules": [
+    {
+      "description": "HERO links this crate beside sqlx-sqlite, and only one libsqlite3-sys may be linked. rusqlite 0.44 needs libsqlite3-sys 0.41; sqlx-sqlite 0.9.1 accepts only versions below it. Raise this with HERO's sqlx.",
+      "matchManagers": ["cargo"],
+      "matchPackageNames": ["rusqlite"],
+      "allowedVersions": "<0.44"
+    }
   ]
 }

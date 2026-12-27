@@ -27,6 +27,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   With mail-auth's change, the lock file is 15 crates shorter.
 - rusqlite stays at 0.43: 0.44 needs libsqlite3-sys 0.41, and sqlx-sqlite
   0.9.1, which HERO links beside this crate, accepts only versions below it.
+  Renovate moved it to 0.44 (#47), so HERO could not build with this crate;
+  `renovate.json` now holds it below 0.44.
 - **rmcp 3.12.1**, version 1.0.2 — exact-pinned to the HERO workspace's rmcp,
   so the app still links one copy. Nothing this server sends changes. Over
   stdio, a request longer than the line limit is now answered with an error
