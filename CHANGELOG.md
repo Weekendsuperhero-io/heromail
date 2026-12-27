@@ -12,6 +12,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Changed
+- **rmcp 3.17.0**, version 1.0.5: exact-pinned to the HERO workspace's rmcp,
+  so the app still links one copy. Nothing this server sends changes: its name
+  and version are set by hand, so the macros' new default server info
+  (rust-sdk#1711) is not used, and the rest of 3.16 and 3.17 is OAuth and the
+  client. A notification sent while `initialize` is being answered now goes
+  out after the answer instead of waiting on it (#1647).
+- **mail-auth 0.17.4 and aws-lc-rs 1.20**, moved together: mail-auth no longer
+  names `aws-lc-sys` itself, so AWS-LC is still built once. This crate checks
+  DKIM only, so mail-auth's SPF, DMARC and ARC fixes are not reached.
+- **printpdf 0.14**, which draws the PDF of a thread record.
+- **zbus-secret-service-keyring-store 2.0** on Linux, on zbus 6. An entry is
+  found by the same attributes as before, so saved passwords are still found.
+  With mail-auth's change, the lock file is 15 crates shorter.
+- rusqlite stays at 0.43: 0.44 needs libsqlite3-sys 0.41, and sqlx-sqlite
+  0.9.1, which HERO links beside this crate, accepts only versions below it.
 - **rmcp 3.12.1**, version 1.0.2 — exact-pinned to the HERO workspace's rmcp,
   so the app still links one copy. Nothing this server sends changes. Over
   stdio, a request longer than the line limit is now answered with an error
