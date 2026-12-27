@@ -49,7 +49,7 @@ lettre = { version = "0.11", default-features = false, features = ["builder"] }
 mail-parser = "1.0.2"
 # aws-lc-rs, not ring: HERO links this crate and ships one rustls crypto
 # provider. mail-auth 0.16 uses the same aws-lc-sys 0.47 as aws-lc-rs 1.19.
-mail-auth = { version = "0.16", default-features = false, features = ["aws-lc-rs", "rustls-platform-verifier"] }
+mail-auth = { version = "0.17", default-features = false, features = ["aws-lc-rs", "rustls-platform-verifier"] }
 parking_lot = "0.13"
 percent-encoding = "2"
 printpdf = { version = "0.12", default-features = false }
