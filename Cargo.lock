@@ -1077,9 +1077,9 @@ checksum = "7360491ce676a36bf9bb3c56c1aa791658183a54d2744120f27285738d90465a"
 
 [[package]]
 name = "fast_html2md"
-version = "0.0.66"
+version = "0.0.69"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "55d6b7ee1812bc8dca58ac4c3f285eff8044b057e7bde5d24ee942ceff7c989c"
+checksum = "00ea02c7f744d907b1e8562bd57a1d1d3d29a61a7a9aa43fdf20d26bec73ab6d"
 dependencies = [
  "auto_encoder",
  "futures-util",
